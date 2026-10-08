@@ -18,11 +18,11 @@ Um mit Google Cloud NetApp Volumes arbeiten zu können, müssen Sie den Mitglied
 
 
 
-[[assign-roles-to-the-service-account-member]]
-== Weisen Sie dem Servicekontomitglied Rollen zu.
+[[assign-roles-to-netapp-console-users]]
+== Zuweisen von Rollen an NetApp Console Benutzer
 
 . Melden Sie sich bei der https://docs.netapp.com/us-en/console-setup-admin/task-logging-in.html["NetApp Console"^] Die
-. Wählen Sie *Administration* und dann *Identität und Zugriff*.
+. Die Auswahl erfolgt über *Administration*, *Identität und Zugriff* und dann *Mitglieder*.
 . Wählen Sie das Aktionsmenü ausimage:screenshot_gallery_options.gif["Ein Symbol mit drei Punkten."] Klicken Sie neben dem Mitglied, dem Sie eine Rolle zuweisen möchten, und wählen Sie *Rolle hinzufügen*.
 . Um eine Rolle hinzuzufügen, führen Sie die Schritte im Dialogfeld aus:
 +

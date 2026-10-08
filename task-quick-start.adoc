@@ -2,9 +2,9 @@
 sidebar: sidebar 
 permalink: task-quick-start.html 
 keywords: set up google cloud netapp volumes, quick start,system 
-summary: Beginnen Sie mit Google Cloud NetApp Volumes , indem Sie Google Cloud einrichten und dann ein System erstellen. 
+summary: Der Einstieg in Google Cloud NetApp Volumes erfolgt durch das Zuweisen von NetApp Console Rollen, das Hinzufügen von Anmeldeinformationen und das Erkennen eines Systems. 
 ---
-= Workflow „Erste Schritte“
+= Schnellstart für Google Cloud NetApp Volumes
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
@@ -14,16 +14,16 @@ summary: Beginnen Sie mit Google Cloud NetApp Volumes , indem Sie Google Cloud e
 
 
 [role="lead"]
-Beginnen Sie mit Google Cloud NetApp Volumes , indem Sie Google Cloud einrichten und dann ein System erstellen.
+Der Einstieg in Google Cloud NetApp Volumes erfolgt durch das Zuweisen Ihrer NetApp Console Rolle, das Hinzufügen von Anmeldeinformationen und die Erkennung eines Systems.
 
-.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-1.png["Eins"] link:task-set-up-gcnv.html["Einrichten von Google Cloud NetApp Volumes"]
-[role="quick-margin-para"]
-Erstellen Sie bei Google ein Dienstkonto.
-
-.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-2.png["Zwei"] link:task-add-roles.html["Rollen zuweisen"]
+.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-1.png["Eins"] link:task-add-roles.html["Rollen zuweisen"]
 [role="quick-margin-para"]
 Weisen Sie den Mitgliedern über die NetApp Console die richtigen Rollen zu.
 
+.image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-2.png["Zwei"] link:https://docs.netapp.com/us-en/data-services-workloads/gcnv/add-credentials.html["Anmeldeinformationen hinzufügen"]
+[role="quick-margin-para"]
+In der NetApp Console lassen sich Anmeldeinformationen für Google Cloud NetApp Volumes hinzufügen.
+
 .image:https://raw.githubusercontent.com/NetAppDocs/common/main/media/number-3.png["Drei"] link:task-create-system.html["Ein System hinzufügen"]
 [role="quick-margin-para"]
-Klicken Sie in der NetApp Console auf *System hinzufügen*, dann auf *Google Cloud Platform*, dann auf * Google Cloud NetApp Volumes* und dann auf *Erkennen*.  Geben Sie die Details zum Dienstkonto und zum Google Cloud-Projekt an.
+In der NetApp Console erfolgt die Ermittlung eines Systems anhand der Anmeldeinformationen, des Google Cloud-Projekts und der unterstützten Region.

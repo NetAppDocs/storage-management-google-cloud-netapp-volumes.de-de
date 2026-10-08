@@ -4,7 +4,7 @@ permalink: task-manage-volumes.html
 keywords: google cloud netapp volumes, view volumes 
 summary: Nachdem Sie Ihr System eingerichtet haben, können Sie Ihre Google Cloud NetApp -Volumes anzeigen. 
 ---
-= Vorhandene Volumes verwalten
+= Verwalten von Volumes in Google Cloud NetApp Volumes
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

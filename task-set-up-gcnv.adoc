@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar 
 permalink: task-set-up-gcnv.html 
-keywords: setup, set up, api, service account, requirements, permissions, google cloud netapp volumes, gcnv, bluexp, netapp console 
+keywords: setup, set up, api, service account, requirements, permissions, google cloud netapp volumes, gcnv, netapp console 
 summary: Die NetApp Console benötigt Zugriff auf die Google Cloud NetApp Volumes -API und die richtigen Berechtigungen über ein Google Cloud-Dienstkonto. 
 ---
 = Einrichten von Google Cloud NetApp Volumes
@@ -44,7 +44,7 @@ NOTE: Änderungen an den Google Cloud-Projektberechtigungen können einige Minut
 Die Google Cloud Console generiert basierend auf diesem Namen eine Dienstkonto-ID.  Bearbeiten Sie die ID bei Bedarf. Sie können die ID später nicht mehr ändern.
 
 .. Klicken Sie auf *Erstellen und fortfahren*.
-.. Wählen Sie in der Rollenliste die Rolle *Google Cloud NetApp Volumes Admin* oder *Google Cloud NetApp Volumes Viewer* aus.
+.. In der Rollenliste stehen die Rollen *Google Cloud NetApp Volumes admin* oder *Google Cloud NetApp Volumes viewer* zur Auswahl.
 .. Wählen Sie *Weiter*.
 +
 Alternativ können Sie die Rolle auch über die gcloud CLI zuweisen:

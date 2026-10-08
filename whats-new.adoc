@@ -4,7 +4,7 @@ permalink: whats-new.html
 keywords: 'what"s new, features, new, release notes, bugs, limitations, known issues, enhancements, fixes' 
 summary: Informieren Sie sich über die Neuerungen bei der Unterstützung von Google Cloud NetApp Volumes in der NetApp Console. 
 ---
-= Was ist neu
+= Neuerungen bei Google Cloud NetApp Volumes
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 

@@ -22,10 +22,10 @@ Cloud-Volumes für dieses Abonnement werden im System angezeigt.
 NOTE: Wenn Sie Abonnements und Volumes in mehreren Google Cloud-Projekten haben, müssen Sie diese Aufgabe für jedes Projekt ausführen.
 
 .Bevor Sie beginnen
-Beim Hinzufügen eines Abonnements für jedes Projekt müssen Sie über die folgenden Informationen verfügen:
+Vor dem Hinzufügen eines Systems für jedes Projekt muss Folgendes erfüllt sein:
 
-* E-Mail-Adresse des Google-Dienstkontos
-* Projektname
+* Das Google Cloud Dienstkonto ist eingerichtet, und die Zugangsdaten sind in der NetApp Console verfügbar. Einzelheiten sind unter link:task-set-up-gcnv.html["Einrichten von Google Cloud NetApp Volumes"] verfügbar.
+* Sie haben die Administrator- oder Viewer-Rolle für Google Cloud NetApp Volumes in der NetApp Console. Details finden Sie unter link:task-add-roles.html["Weisen Sie Google Cloud NetApp Volumes Rollen zu"].
 
 
 .Schritte
@@ -35,10 +35,11 @@ Beim Hinzufügen eines Abonnements für jedes Projekt müssen Sie über die folg
 . Geben Sie Informationen zu Ihrem NetApp Volumes-Abonnement an:
 +
 .. Geben Sie den Systemnamen ein, den Sie verwenden möchten.
-.. Fügen Sie die zugehörige E-Mail-Adresse des Google-Dienstkontos ein. Weitere Einzelheiten finden Sie unterlink:task-set-up-gcnv.html["Einrichten eines Dienstkontos"] .
-.. Wählen Sie *Anmeldeinformationen anwenden*, um den Projektnamen und die Region abzurufen.
-.. Wählen Sie unter *Projektname* den Namen Ihres Google Cloud-Projekts aus.
-.. Wählen Sie unter *Region* die Region aus, in der Sie das System erstellen möchten. Die Region muss eine der unterstützten Regionen für Google Cloud NetApp Volumes sein.
+.. Unter *Anmeldeinformationen* werden die für Google Cloud NetApp Volumes zu verwendenden Anmeldeinformationen ausgewählt.
++
+Falls keine Anmeldeinformationen aufgeführt sind, ist vor dem Fortfahren das Hinzufügen von Anmeldeinformationen für Google Cloud NetApp Volumes erforderlich. Die Projekt- und Regionsauswahl ist erst verfügbar, wenn Anmeldeinformationen vorliegen.
+
+.. In *Region* steht eine unterstützte Region für Google Cloud NetApp Volumes zur Auswahl.
 .. Wählen Sie *Entdecken*.
 
 
